@@ -1,33 +1,37 @@
 {
- "version": "0.7.1",
+ "version": "0.7.2",
  "pt": [
-  "Grade no chão ligada de fábrica, com a cruz do centro da cena. O botão para esconder fica na barra da esquerda",
-  "Mover a vista mexe só a câmera: objeto, chão, grade e círculo da luz andam juntos",
-  "O chão fica no lugar quando você levanta um objeto, e a sombra no chão também",
-  "Ao mover um objeto pelas setas, um fio até o chão mostra a altura dele",
-  "Objetos novos já entram apoiados no chão, e Apoiar no chão usa o chão da cena",
-  "De frente e de lado, o chão aparece como uma linha"
+  "Todos os 82 chaveiros do CS2 refeitos com os materiais e as fórmulas do próprio jogo: cores, glitter, brilho perolado e reflexos",
+  "Pattern de 0 a 100.000 na janela Chaveiro: arraste, digite, sorteie ou volte ao da loja",
+  "Butaninho com vidro transparente e líquido dentro, que balança com a arma, faz ondas e bolhas. A cor e o nível vêm do pattern",
+  "Bola 8 Mestre: escolha a resposta que aparece na janelinha",
+  "Placa de Adesivo com vidro que mostra o fundo e a moldura na cor da raridade do adesivo",
+  "O link Inspecionar no jogo traz também o pattern do chaveiro",
+  "Relevo das skins do CS2 corrigido: estava girado e mais forte do que no jogo",
+  "Adesivos do CS2 com o brilho certo do papel, que saía fosco demais"
  ],
  "en": [
-  "Floor grid on by default, with a cross at the center of the scene. The button to hide it is in the left bar",
-  "Panning only moves the camera: object, floor, grid and light ring move together",
-  "The floor stays put when you lift an object, and so does the shadow on the floor",
-  "When you move an object by its arrows, a line down to the floor shows how high it is",
-  "New objects come in resting on the floor, and Drop to floor uses the scene floor",
-  "From the front and the sides, the floor shows as a line"
+  "All 82 CS2 charms rebuilt with the game's own materials and formulas: colours, glitter, pearlescence and reflections",
+  "Pattern from 0 to 100,000 in the Charm window: drag, type, randomise or go back to the store one",
+  "Butane Buddy with see-through glass and liquid inside that swings with the weapon, makes waves and bubbles. Colour and level come from the pattern",
+  "8 Ball IGL: choose the answer that shows in its window",
+  "Sticker Slab with glass that shows the background and the frame in the sticker's rarity colour",
+  "The Inspect in Game link also brings the charm pattern",
+  "Fixed the surface relief of CS2 skins: it was rotated and stronger than in the game",
+  "CS2 stickers with the right paper gloss, which came out too matte"
  ],
  "files": [
   {
    "name": "Tempera3D.exe",
-   "file": "Tempera3D.exe-dc59fbdc010e.gz",
-   "sha256": "dc59fbdc010e532df8d7c740c63e7afbd2b42cb985b3e1a251bbdc87c15dd5d3",
-   "size": 38971568
+   "file": "Tempera3D.exe-956ed9b62f8e.gz",
+   "sha256": "956ed9b62f8ececd49079f05827cfc42ef2531b3e250528e313c94db1c417eaf",
+   "size": 39586302
   },
   {
    "name": "Tempera3D-After.dll",
-   "file": "Tempera3D-After.dll-60c942369f9d.gz",
-   "sha256": "60c942369f9d86d168615f72cb67ca714e10bf8398c206de33ca40f006cd2580",
-   "size": 21170330
+   "file": "Tempera3D-After.dll-9eb74b09c85b.gz",
+   "sha256": "9eb74b09c85b8be970add8a446f7f78d8f1bf9841b0660ea31d89b8dc3e41718",
+   "size": 21456787
   },
   {
    "name": "Tempera3D.aex",
@@ -37,9 +41,9 @@
   },
   {
    "name": "Tempera3D-CS2.exe",
-   "file": "Tempera3D-CS2.exe-bf07cb6590b8.gz",
-   "sha256": "bf07cb6590b88741fc73a1805f669d8c676e91569918eac50d9a4b55387a5adc",
-   "size": 45817214
+   "file": "Tempera3D-CS2.exe-9ac0e1fd38ef.gz",
+   "sha256": "9ac0e1fd38ef12c36b54b51bfb373e992c8a1d0f3a1a83b3bb3454e30db05ca4",
+   "size": 45817670
   },
   {
    "name": "LICENCAS.txt",
