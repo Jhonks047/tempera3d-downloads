@@ -1,37 +1,39 @@
 {
- "version": "0.7.3",
+ "version": "0.8.0",
  "pt": [
-  "Armas e facas do CS2 com todos os movimentos do jogo: sacar, inspecionar, recarregar, atirar e os golpes de faca. A AK-47 passou de 6 opções para 12, e a Butterfly tem 16",
-  "A arma inteira se move como na sua mão: gira na inspeção e dá o coice no tiro",
-  "Tempo de cada animação igual ao do jogo",
-  "Saíram da lista as poses paradas que não faziam nada",
-  "Nomes em português. O nome original do arquivo aparece ao passar o mouse",
-  "Segurar a arma no lugar: só o ferrolho, o carregador e o gatilho se mexem",
-  "O chaveiro acompanha a arma e balança com a animação, aqui e no After",
-  "Projetos antigos recebem as animações novas sozinhos ao abrir"
+  "Luzes para posicionar na cena, ao lado da Câmera (tecla L): spot, ponto, softbox, luz ambiente e sol. Arraste o ponto da luz e a bolinha de para onde ela aponta",
+  "Mirar com um clique: clique na arma onde quer o brilho, e a luz vai para o lugar certo",
+  "Softbox que aparece refletido no metal, e sombra que abre conforme o tamanho da luz",
+  "Cenários de luz: guarde todas as luzes com o HDRI e use em outra skin com um clique. Já vêm seis prontos",
+  "HDRIs dos mapas do CS2, um card por mapa: bomb A, bomb B e um interior, lidos do jogo instalado",
+  "O sol do mapa entra junto, com a direção, a cor e a força dele",
+  "A aba e a janela do ambiente agora se chamam HDRI (tecla U)",
+  "Brilho das skins e chaveiros com a conta do próprio CS2: o plástico preto reflete menos e o metal áspero escurece menos",
+  "As luzes valem também no After"
  ],
  "en": [
-  "CS2 guns and knives with every move from the game: draw, inspect, reload, shoot and the knife attacks. The AK-47 went from 6 options to 12, and the Butterfly has 16",
-  "The whole gun moves as it does in your hand: it turns when you inspect it and kicks when you shoot",
-  "Every animation takes the same time as in the game",
-  "The still poses that did nothing left the list",
-  "Readable names. The original file name shows when you hover",
-  "Hold the gun in place: only the bolt, the magazine and the trigger move",
-  "The charm follows the gun and swings with the animation, here and in After Effects",
-  "Old projects get the new animations by themselves when you open them"
+  "Lights to place in the scene, next to Camera (L key): spot, point, softbox, ambient light and sun. Drag the light's dot and the small circle it aims at",
+  "Aim with a click: click the gun where you want the shine, and the light goes to the right place",
+  "A softbox that shows reflected in metal, and shadows that open up with the size of the light",
+  "Light setups: keep every light with the HDRI and use them on another skin with one click. Six come ready",
+  "HDRIs from the CS2 maps, one card per map: bombsite A, bombsite B and an interior, read from the installed game",
+  "The map's sun comes along, with its direction, colour and power",
+  "The environment tab and window are now called HDRI (U key)",
+  "Skins and charms shine with CS2's own maths: black plastic reflects less and rough metal darkens less",
+  "The lights also work in After Effects"
  ],
  "files": [
   {
    "name": "Tempera3D.exe",
-   "file": "Tempera3D.exe-9202cbd75662.gz",
-   "sha256": "9202cbd756620a611c1342d8977fb90dbf41f6e5bc4e66fdd1ffae582c003339",
-   "size": 39616456
+   "file": "Tempera3D.exe-e510c6803d42.gz",
+   "sha256": "e510c6803d42c5c4f856f3d5ad4d8067b31cbb27d60735340b839886c223e532",
+   "size": 40175324
   },
   {
    "name": "Tempera3D-After.dll",
-   "file": "Tempera3D-After.dll-d8ec676833bc.gz",
-   "sha256": "d8ec676833bc0143aeff657da0d2920980c64348e1fc0a5b8ca8695338b88b35",
-   "size": 21460464
+   "file": "Tempera3D-After.dll-2622250b3183.gz",
+   "sha256": "2622250b3183c0c6f344124aeb976c32e61792d268f38f171b0b797024259623",
+   "size": 21534124
   },
   {
    "name": "Tempera3D.aex",
@@ -41,9 +43,9 @@
   },
   {
    "name": "Tempera3D-CS2.exe",
-   "file": "Tempera3D-CS2.exe-777d8ac2097b.gz",
-   "sha256": "777d8ac2097b9194832c971aff2d171362f44f7dea8a4d324aa5f9a5d5e27dc5",
-   "size": 45824836
+   "file": "Tempera3D-CS2.exe-683ee750efbb.gz",
+   "sha256": "683ee750efbb9ba7fac77975de6b68f37035b626259edcb34305487abf839d25",
+   "size": 45836086
   },
   {
    "name": "LICENCAS.txt",
