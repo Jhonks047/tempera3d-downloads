@@ -1,0 +1,51 @@
+{
+ "version": "0.6.1",
+ "pt": [
+  "Um instalador só, sem .bat e sem administrador; o programa se atualiza sozinho",
+  "Instalar no After Effects por dentro do programa, só no After que existe de verdade",
+  "Adesivo solto agora vem no papel do CS2, com papel e adesivo que ligam e desligam",
+  "Texturas leves para PCs mais fracos (janela Vista); a imagem exportada continua completa",
+  "Guardar os seus acabamentos e arrastar da biblioteca para uma parte do modelo",
+  "Adicionar HDRIs, ajustar cada uma e criar ambientes com as suas luzes"
+ ],
+ "en": [
+  "A single installer, no .bat and no administrator; the program updates itself",
+  "Install into After Effects from inside the program, only in the After that is really there",
+  "Loose stickers now come on the CS2 paper; paper and sticker can be shown or hidden",
+  "Light textures for weaker PCs (View window); the exported image is still complete",
+  "Save your own finishes and drag from the library onto a part of the model",
+  "Add HDRIs, adjust each one and build environments with your own lights"
+ ],
+ "files": [
+  {
+   "name": "Tempera3D.exe",
+   "file": "Tempera3D.exe-513d087e4302.gz",
+   "sha256": "513d087e4302549bcf97bb2882d1cdcd49872a9105c4a54287034f1a05415f42",
+   "size": 38525162
+  },
+  {
+   "name": "Tempera3D-After.dll",
+   "file": "Tempera3D-After.dll-d22898f9c21a.gz",
+   "sha256": "d22898f9c21af76716aa2e992c1e41bbd14064fda882ca7ca94c068e87ad3e93",
+   "size": 21082451
+  },
+  {
+   "name": "Tempera3D.aex",
+   "file": "Tempera3D.aex-d3b0fe2dda8d.gz",
+   "sha256": "d3b0fe2dda8d9ff54ebe28e0d36eeafce7e2f29c7b9e67c57faa13fca2bf6d6f",
+   "size": 388264
+  },
+  {
+   "name": "Tempera3D-CS2.exe",
+   "file": "Tempera3D-CS2.exe-e0d6fbb9e5eb.gz",
+   "sha256": "e0d6fbb9e5eba13add46af727417e5552a2a8b34a8f2e907fa454d89f5f6a462",
+   "size": 45812593
+  },
+  {
+   "name": "LICENCAS.txt",
+   "file": "LICENCAS.txt-160011cfede5.gz",
+   "sha256": "160011cfede57c1964d641e7493b69afba9d1687effc562d4ff30072a42b7692",
+   "size": 423903
+  }
+ ]
+}
