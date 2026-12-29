@@ -1,18 +1,39 @@
 {
- "version": "0.8.1",
+ "version": "0.9.0",
  "pt": [
-  "Ao abrir, o programa procura versão nova na hora e mostra no meio da tela o que ela traz",
-  "Atualizar agora baixa, troca e abre de novo com o seu projeto. Se preferir, clique em Agora não e continue trabalhando",
-  "O botão Versão nova fica no alto enquanto houver uma para entrar",
-  "Quem pulou versões vê o que perdeu em cada uma"
+  "Na primeira vez que o programa abre, um tutorial mostra como pôr uma skin na cena, acender as luzes e exportar a imagem, apontando para a tela de verdade",
+  "A parte do After Effects vai de instalar o efeito até animar com keyframes. Dá para ver só ela",
+  "Para abrir quando quiser: clique no nome do projeto, no alto à esquerda, e em Tutorial",
+  "Conserto: as setas do objeto voltaram a mover, girar e mudar o tamanho. Desde a 0.8.0, puxar uma delas girava a câmera"
  ],
  "en": [
-  "When you open it, the program looks for a new version right away and shows what it brings in the middle of the screen",
-  "Update now downloads it, swaps it in and reopens with your project. If you prefer, click Not now and keep working",
-  "The New version button stays at the top while there is one to install",
-  "If you skipped versions, you see what you missed in each one"
+  "The first time the program opens, a tutorial shows how to put a skin in the scene, turn on the lights and export the picture, pointing at the real screen",
+  "The After Effects part goes from installing the effect to animating with keyframes. You can see just that part",
+  "To open it any time: click the project name, at the top left, then Tutorial",
+  "Fix: the object's arrows move, rotate and resize again. Since 0.8.0, pulling one of them turned the camera"
  ],
  "notes": [
+  {
+   "version": "0.9.0",
+   "pt": {
+    "title": "Tutorial passo a passo",
+    "items": [
+     "Na primeira vez que o programa abre, um tutorial mostra como pôr uma skin na cena, acender as luzes e exportar a imagem, apontando para a tela de verdade",
+     "A parte do After Effects vai de instalar o efeito até animar com keyframes. Dá para ver só ela",
+     "Para abrir quando quiser: clique no nome do projeto, no alto à esquerda, e em Tutorial",
+     "Conserto: as setas do objeto voltaram a mover, girar e mudar o tamanho. Desde a 0.8.0, puxar uma delas girava a câmera"
+    ]
+   },
+   "en": {
+    "title": "Step-by-step tutorial",
+    "items": [
+     "The first time the program opens, a tutorial shows how to put a skin in the scene, turn on the lights and export the picture, pointing at the real screen",
+     "The After Effects part goes from installing the effect to animating with keyframes. You can see just that part",
+     "To open it any time: click the project name, at the top left, then Tutorial",
+     "Fix: the object's arrows move, rotate and resize again. Since 0.8.0, pulling one of them turned the camera"
+    ]
+   }
+  },
   {
    "version": "0.8.1",
    "pt": {
@@ -248,15 +269,15 @@
  "files": [
   {
    "name": "Tempera3D.exe",
-   "file": "Tempera3D.exe-fd78906ae7c1.gz",
-   "sha256": "fd78906ae7c1a210395bb593430d94d17d0d09b8b30f8e4edcc830770f441561",
-   "size": 40181906
+   "file": "Tempera3D.exe-79652ff7e4c1.gz",
+   "sha256": "79652ff7e4c1351ed12dff3258eb74948173aced40cc79088adcd6ecc209bdab",
+   "size": 40315553
   },
   {
    "name": "Tempera3D-After.dll",
-   "file": "Tempera3D-After.dll-bdbfab8bbd6f.gz",
-   "sha256": "bdbfab8bbd6fba326f92a93ca59ad66eed1054d3c7c49cac1fff7038985d534b",
-   "size": 21532962
+   "file": "Tempera3D-After.dll-798d4be0145e.gz",
+   "sha256": "798d4be0145e5c5c5c742357c4c5d3b474106480f08477fa527a41e9e2d8ec7b",
+   "size": 21541758
   },
   {
    "name": "Tempera3D.aex",
