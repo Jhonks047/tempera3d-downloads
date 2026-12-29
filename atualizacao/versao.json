@@ -1,37 +1,45 @@
 {
- "version": "0.6.2",
+ "version": "0.6.3",
  "pt": [
-  "Esta é a primeira atualização automática: daqui em diante é sempre assim",
-  "Desinstalar e instalar de novo em seguida não perde mais arquivos"
+  "O adesivo solto vem na folha do próprio CS2, com o papel de verdade atrás e o adesivo numa segunda camada, na frente",
+  "Três papéis para escolher: o que o CS2 usa hoje, o do logo forte e o original do CS:GO, se ele estiver instalado. Também dá para usar uma imagem sua",
+  "Raspagem com botão de raspar aos poucos, ajuste dos riscos e a sobra de papel que fica no lugar",
+  "Luz nova na biblioteca: Inspeção do CS2, para o item aparecer como na tela do jogo",
+  "Quem tem o CS:GO antigo instalado ao lado do CS2 não perde mais a biblioteca de skins",
+  "Esta janela de novidades aparece depois de cada atualização e fica guardada em Vista > Programa"
  ],
  "en": [
-  "This is the first automatic update: from now on it always works like this",
-  "Uninstalling and installing again right away no longer loses files"
+  "Loose stickers come on CS2's own sheet, with the real paper behind and the sticker as a second layer in front",
+  "Three papers to choose from: the one CS2 uses today, the one with the strong logo and the original from CS:GO, if it is installed. You can also use a picture of yours",
+  "Scraping with a button to scrape little by little, control over the scratches and the paper residue left behind",
+  "New light in the library: CS2 inspect, so the item looks like it does on the game screen",
+  "Having the old CS:GO installed next to CS2 no longer breaks the skin library",
+  "This what's new window shows up after every update and stays available in View > Program"
  ],
  "files": [
   {
    "name": "Tempera3D.exe",
-   "file": "Tempera3D.exe-29abb48ef008.gz",
-   "sha256": "29abb48ef008e358d4fa8a9e184d61120890d38da2ffb9f73d00cb598474c2b3",
-   "size": 38531526
+   "file": "Tempera3D.exe-1bc23430c4b1.gz",
+   "sha256": "1bc23430c4b1e0f3905655e9bacf05e29017e7e33219e43b8beb05f45c0c432d",
+   "size": 38550731
   },
   {
    "name": "Tempera3D-After.dll",
-   "file": "Tempera3D-After.dll-f7b679e34668.gz",
-   "sha256": "f7b679e34668fda71783650d251d582be550d22125e73f4861965faef30ab920",
-   "size": 21082122
+   "file": "Tempera3D-After.dll-3df745c082a1.gz",
+   "sha256": "3df745c082a17fdaba2a68e17126b7f7f2d610156e896394ea10b3d4e1d1e7c2",
+   "size": 21070721
   },
   {
    "name": "Tempera3D.aex",
-   "file": "Tempera3D.aex-d3b0fe2dda8d.gz",
-   "sha256": "d3b0fe2dda8d9ff54ebe28e0d36eeafce7e2f29c7b9e67c57faa13fca2bf6d6f",
+   "file": "Tempera3D.aex-38da4df99ba2.gz",
+   "sha256": "38da4df99ba2f5126f93389f94eff71c98b4e79968617c99170ae13aa7853d38",
    "size": 388264
   },
   {
    "name": "Tempera3D-CS2.exe",
-   "file": "Tempera3D-CS2.exe-e0d6fbb9e5eb.gz",
-   "sha256": "e0d6fbb9e5eba13add46af727417e5552a2a8b34a8f2e907fa454d89f5f6a462",
-   "size": 45812593
+   "file": "Tempera3D-CS2.exe-e8feb898d323.gz",
+   "sha256": "e8feb898d3234488bc09c5d2e80d8da21a96d1dfbe70fb81363b4de207c575bd",
+   "size": 45814322
   },
   {
    "name": "LICENCAS.txt",
