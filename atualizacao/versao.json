@@ -1,39 +1,262 @@
 {
- "version": "0.8.0",
+ "version": "0.8.1",
  "pt": [
-  "Luzes para posicionar na cena, ao lado da Câmera (tecla L): spot, ponto, softbox, luz ambiente e sol. Arraste o ponto da luz e a bolinha de para onde ela aponta",
-  "Mirar com um clique: clique na arma onde quer o brilho, e a luz vai para o lugar certo",
-  "Softbox que aparece refletido no metal, e sombra que abre conforme o tamanho da luz",
-  "Cenários de luz: guarde todas as luzes com o HDRI e use em outra skin com um clique. Já vêm seis prontos",
-  "HDRIs dos mapas do CS2, um card por mapa: bomb A, bomb B e um interior, lidos do jogo instalado",
-  "O sol do mapa entra junto, com a direção, a cor e a força dele",
-  "A aba e a janela do ambiente agora se chamam HDRI (tecla U)",
-  "Brilho das skins e chaveiros com a conta do próprio CS2: o plástico preto reflete menos e o metal áspero escurece menos",
-  "As luzes valem também no After"
+  "Ao abrir, o programa procura versão nova na hora e mostra no meio da tela o que ela traz",
+  "Atualizar agora baixa, troca e abre de novo com o seu projeto. Se preferir, clique em Agora não e continue trabalhando",
+  "O botão Versão nova fica no alto enquanto houver uma para entrar",
+  "Quem pulou versões vê o que perdeu em cada uma"
  ],
  "en": [
-  "Lights to place in the scene, next to Camera (L key): spot, point, softbox, ambient light and sun. Drag the light's dot and the small circle it aims at",
-  "Aim with a click: click the gun where you want the shine, and the light goes to the right place",
-  "A softbox that shows reflected in metal, and shadows that open up with the size of the light",
-  "Light setups: keep every light with the HDRI and use them on another skin with one click. Six come ready",
-  "HDRIs from the CS2 maps, one card per map: bombsite A, bombsite B and an interior, read from the installed game",
-  "The map's sun comes along, with its direction, colour and power",
-  "The environment tab and window are now called HDRI (U key)",
-  "Skins and charms shine with CS2's own maths: black plastic reflects less and rough metal darkens less",
-  "The lights also work in After Effects"
+  "When you open it, the program looks for a new version right away and shows what it brings in the middle of the screen",
+  "Update now downloads it, swaps it in and reopens with your project. If you prefer, click Not now and keep working",
+  "The New version button stays at the top while there is one to install",
+  "If you skipped versions, you see what you missed in each one"
+ ],
+ "notes": [
+  {
+   "version": "0.8.1",
+   "pt": {
+    "title": "Aviso de versão nova ao abrir",
+    "items": [
+     "Ao abrir, o programa procura versão nova na hora e mostra no meio da tela o que ela traz",
+     "Atualizar agora baixa, troca e abre de novo com o seu projeto. Se preferir, clique em Agora não e continue trabalhando",
+     "O botão Versão nova fica no alto enquanto houver uma para entrar",
+     "Quem pulou versões vê o que perdeu em cada uma"
+    ]
+   },
+   "en": {
+    "title": "New version notice when you open",
+    "items": [
+     "When you open it, the program looks for a new version right away and shows what it brings in the middle of the screen",
+     "Update now downloads it, swaps it in and reopens with your project. If you prefer, click Not now and keep working",
+     "The New version button stays at the top while there is one to install",
+     "If you skipped versions, you see what you missed in each one"
+    ]
+   }
+  },
+  {
+   "version": "0.8.0",
+   "pt": {
+    "title": "Luzes na cena e HDRIs dos mapas",
+    "items": [
+     "Luzes para posicionar na cena, ao lado da Câmera (tecla L): spot, ponto, softbox, luz ambiente e sol. Arraste o ponto da luz e a bolinha de para onde ela aponta",
+     "Mirar com um clique: clique na arma onde quer o brilho, e a luz vai para o lugar certo",
+     "Softbox que aparece refletido no metal, e sombra que abre conforme o tamanho da luz",
+     "Cenários de luz: guarde todas as luzes com o HDRI e use em outra skin com um clique. Já vêm seis prontos",
+     "HDRIs dos mapas do CS2, um card por mapa: bomb A, bomb B e um interior, lidos do jogo instalado",
+     "O sol do mapa entra junto, com a direção, a cor e a força dele",
+     "A aba e a janela do ambiente agora se chamam HDRI (tecla U)",
+     "Brilho das skins e chaveiros com a conta do próprio CS2: o plástico preto reflete menos e o metal áspero escurece menos",
+     "As luzes valem também no After"
+    ]
+   },
+   "en": {
+    "title": "Lights in the scene and map HDRIs",
+    "items": [
+     "Lights to place in the scene, next to Camera (L key): spot, point, softbox, ambient light and sun. Drag the light's dot and the small circle it aims at",
+     "Aim with a click: click the gun where you want the shine, and the light goes to the right place",
+     "A softbox that shows reflected in metal, and shadows that open up with the size of the light",
+     "Light setups: keep every light with the HDRI and use them on another skin with one click. Six come ready",
+     "HDRIs from the CS2 maps, one card per map: bombsite A, bombsite B and an interior, read from the installed game",
+     "The map's sun comes along, with its direction, colour and power",
+     "The environment tab and window are now called HDRI (U key)",
+     "Skins and charms shine with CS2's own maths: black plastic reflects less and rough metal darkens less",
+     "The lights also work in After Effects"
+    ]
+   }
+  },
+  {
+   "version": "0.7.3",
+   "pt": {
+    "title": "As animações de verdade das armas",
+    "items": [
+     "Armas e facas do CS2 com todos os movimentos do jogo: sacar, inspecionar, recarregar, atirar e os golpes de faca. A AK-47 passou de 6 opções para 12, e a Butterfly tem 16",
+     "A arma inteira se move como na sua mão: gira na inspeção e dá o coice no tiro",
+     "Tempo de cada animação igual ao do jogo",
+     "Saíram da lista as poses paradas que não faziam nada",
+     "Nomes em português. O nome original do arquivo aparece ao passar o mouse",
+     "Segurar a arma no lugar: só o ferrolho, o carregador e o gatilho se mexem",
+     "O chaveiro acompanha a arma e balança com a animação, aqui e no After",
+     "Projetos antigos recebem as animações novas sozinhos ao abrir"
+    ]
+   },
+   "en": {
+    "title": "The real weapon animations",
+    "items": [
+     "CS2 guns and knives with every move from the game: draw, inspect, reload, shoot and the knife attacks. The AK-47 went from 6 options to 12, and the Butterfly has 16",
+     "The whole gun moves as it does in your hand: it turns when you inspect it and kicks when you shoot",
+     "Every animation takes the same time as in the game",
+     "The still poses that did nothing left the list",
+     "Readable names. The original file name shows when you hover",
+     "Hold the gun in place: only the bolt, the magazine and the trigger move",
+     "The charm follows the gun and swings with the animation, here and in After Effects",
+     "Old projects get the new animations by themselves when you open them"
+    ]
+   }
+  },
+  {
+   "version": "0.7.2",
+   "pt": {
+    "title": "Chaveiros iguais aos do jogo",
+    "items": [
+     "Todos os 82 chaveiros do CS2 refeitos com os materiais e as fórmulas do próprio jogo: cores, glitter, brilho perolado e reflexos",
+     "Pattern de 0 a 100.000 na janela Chaveiro: arraste, digite, sorteie ou volte ao da loja",
+     "Butaninho com vidro transparente e líquido dentro, que balança com a arma, faz ondas e bolhas. A cor e o nível vêm do pattern",
+     "Bola 8 Mestre: escolha a resposta que aparece na janelinha",
+     "Placa de Adesivo com vidro que mostra o fundo e a moldura na cor da raridade do adesivo",
+     "O link Inspecionar no jogo traz também o pattern do chaveiro",
+     "Relevo das skins do CS2 corrigido: estava girado e mais forte do que no jogo",
+     "Adesivos do CS2 com o brilho certo do papel, que saía fosco demais"
+    ]
+   },
+   "en": {
+    "title": "Charms just like in the game",
+    "items": [
+     "All 82 CS2 charms rebuilt with the game's own materials and formulas: colours, glitter, pearlescence and reflections",
+     "Pattern from 0 to 100,000 in the Charm window: drag, type, randomise or go back to the store one",
+     "Butane Buddy with see-through glass and liquid inside that swings with the weapon, makes waves and bubbles. Colour and level come from the pattern",
+     "8 Ball IGL: choose the answer that shows in its window",
+     "Sticker Slab with glass that shows the background and the frame in the sticker's rarity colour",
+     "The Inspect in Game link also brings the charm pattern",
+     "Fixed the surface relief of CS2 skins: it was rotated and stronger than in the game",
+     "CS2 stickers with the right paper gloss, which came out too matte"
+    ]
+   }
+  },
+  {
+   "version": "0.7.1",
+   "pt": {
+    "title": "Chão de verdade na cena",
+    "items": [
+     "Grade no chão ligada de fábrica, com a cruz do centro da cena. O botão para esconder fica na barra da esquerda",
+     "Mover a vista mexe só a câmera: objeto, chão, grade e círculo da luz andam juntos",
+     "O chão fica no lugar quando você levanta um objeto, e a sombra no chão também",
+     "Ao mover um objeto pelas setas, um fio até o chão mostra a altura dele",
+     "Objetos novos já entram apoiados no chão, e Apoiar no chão usa o chão da cena",
+     "De frente e de lado, o chão aparece como uma linha"
+    ]
+   },
+   "en": {
+    "title": "A real floor in the scene",
+    "items": [
+     "Floor grid on by default, with a cross at the center of the scene. The button to hide it is in the left bar",
+     "Panning only moves the camera: object, floor, grid and light ring move together",
+     "The floor stays put when you lift an object, and so does the shadow on the floor",
+     "When you move an object by its arrows, a line down to the floor shows how high it is",
+     "New objects come in resting on the floor, and Drop to floor uses the scene floor",
+     "From the front and the sides, the floor shows as a line"
+    ]
+   }
+  },
+  {
+   "version": "0.7.0",
+   "pt": {
+    "title": "Chaveiros nas armas e skins iguais às do jogo",
+    "items": [
+     "Todos os chaveiros do CS2 na aba Chaveiros: um clique e ele se pendura na arma, no lugar que o jogo usa",
+     "Física: o chaveiro balança com a arma, cai na vertical e não atravessa a lateral. Arraste com o mouse para puxar, ou congele a pose para a thumbnail",
+     "A Placa de Adesivo recebe qualquer adesivo do jogo, e o link Inspecionar no jogo traz o chaveiro da arma",
+     "No After, o chaveiro balança com os keyframes do grupo",
+     "Pintura das skins conferida com o shader do próprio CS2, estilo por estilo",
+     "Skins de cor sólida (como Selva e Ultravioleta) agora saem com as cores certas",
+     "Desgaste das armas novas do CS2 com a conta do jogo, mostrando o material de baixo onde a tinta saiu",
+     "Têmpera nova (Tratamento Térmico), retícula e imagens sobrepostas como no jogo",
+     "A busca da biblioteca começa limpa quando você troca entre skins, adesivos e chaveiros"
+    ]
+   },
+   "en": {
+    "title": "Charms on weapons, and skins that match the game",
+    "items": [
+     "Every CS2 charm in the Charms tab: one click and it hangs on the weapon, in the spot the game uses",
+     "Physics: the charm swings with the weapon, hangs straight down and does not go through the side. Drag it with the mouse to pull it, or freeze the pose for a thumbnail",
+     "The Sticker Slab takes any sticker from the game, and the Inspect in Game link brings the weapon's charm",
+     "In After Effects, the charm swings with the group's keyframes",
+     "Skin painting checked against CS2's own shader, style by style",
+     "Solid color skins (like Jungle and Ultraviolet) now come out with the right colors",
+     "Wear on the new CS2 weapons follows the game's math, showing the material underneath where the paint is gone",
+     "New case hardening (Heat Treated), halftone and overlaid images as in the game",
+     "The library search starts clean when you switch between skins, stickers and charms"
+    ]
+   }
+  },
+  {
+   "version": "0.6.3",
+   "pt": {
+    "title": "Adesivos como no jogo",
+    "items": [
+     "O adesivo solto vem na folha do próprio CS2, com o papel de verdade atrás e o adesivo numa segunda camada, na frente",
+     "Três papéis para escolher: o que o CS2 usa hoje, o do logo forte e o original do CS:GO, se ele estiver instalado. Também dá para usar uma imagem sua",
+     "Raspagem com botão de raspar aos poucos, ajuste dos riscos e a sobra de papel que fica no lugar",
+     "Luz nova na biblioteca: Inspeção do CS2, para o item aparecer como na tela do jogo",
+     "Quem tem o CS:GO antigo instalado ao lado do CS2 não perde mais a biblioteca de skins",
+     "Esta janela de novidades aparece depois de cada atualização e fica guardada em Vista > Programa"
+    ]
+   },
+   "en": {
+    "title": "Stickers just like in the game",
+    "items": [
+     "Loose stickers come on CS2's own sheet, with the real paper behind and the sticker as a second layer in front",
+     "Three papers to choose from: the one CS2 uses today, the one with the strong logo and the original from CS:GO, if it is installed. You can also use a picture of yours",
+     "Scraping with a button to scrape little by little, control over the scratches and the paper residue left behind",
+     "New light in the library: CS2 inspect, so the item looks like it does on the game screen",
+     "Having the old CS:GO installed next to CS2 no longer breaks the skin library",
+     "This what's new window shows up after every update and stays available in View > Program"
+    ]
+   }
+  },
+  {
+   "version": "0.6.2",
+   "pt": {
+    "title": "Primeira atualização automática",
+    "items": [
+     "O programa procura, baixa e instala as versões novas sozinho",
+     "Desinstalar e instalar de novo em seguida não perde mais arquivos"
+    ]
+   },
+   "en": {
+    "title": "First automatic update",
+    "items": [
+     "The program looks for, downloads and installs new versions by itself",
+     "Uninstalling and installing again right away no longer loses files"
+    ]
+   }
+  },
+  {
+   "version": "0.6.1",
+   "pt": {
+    "title": "Um instalador só",
+    "items": [
+     "Um executável só, sem .bat e sem administrador",
+     "Instalar no After Effects por dentro do programa, só no After que existe de verdade",
+     "Texturas leves para PCs mais fracos, na janela Vista; a imagem exportada continua completa",
+     "Guardar os seus acabamentos e arrastar da biblioteca para uma parte do modelo",
+     "Adicionar HDRIs, ajustar cada uma e criar ambientes com as suas luzes"
+    ]
+   },
+   "en": {
+    "title": "A single installer",
+    "items": [
+     "A single executable, no .bat and no administrator",
+     "Install into After Effects from inside the program, only in the After that is really there",
+     "Light textures for weaker PCs, in the View window; the exported image is still complete",
+     "Save your own finishes and drag from the library onto a part of the model",
+     "Add HDRIs, adjust each one and build environments with your own lights"
+    ]
+   }
+  }
  ],
  "files": [
   {
    "name": "Tempera3D.exe",
-   "file": "Tempera3D.exe-e510c6803d42.gz",
-   "sha256": "e510c6803d42c5c4f856f3d5ad4d8067b31cbb27d60735340b839886c223e532",
-   "size": 40175324
+   "file": "Tempera3D.exe-fd78906ae7c1.gz",
+   "sha256": "fd78906ae7c1a210395bb593430d94d17d0d09b8b30f8e4edcc830770f441561",
+   "size": 40181906
   },
   {
    "name": "Tempera3D-After.dll",
-   "file": "Tempera3D-After.dll-2622250b3183.gz",
-   "sha256": "2622250b3183c0c6f344124aeb976c32e61792d268f38f171b0b797024259623",
-   "size": 21534124
+   "file": "Tempera3D-After.dll-bdbfab8bbd6f.gz",
+   "sha256": "bdbfab8bbd6fba326f92a93ca59ad66eed1054d3c7c49cac1fff7038985d534b",
+   "size": 21532962
   },
   {
    "name": "Tempera3D.aex",
