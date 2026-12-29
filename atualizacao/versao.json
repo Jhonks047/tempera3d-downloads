@@ -1,33 +1,39 @@
 {
- "version": "0.6.3",
+ "version": "0.7.0",
  "pt": [
-  "O adesivo solto vem na folha do próprio CS2, com o papel de verdade atrás e o adesivo numa segunda camada, na frente",
-  "Três papéis para escolher: o que o CS2 usa hoje, o do logo forte e o original do CS:GO, se ele estiver instalado. Também dá para usar uma imagem sua",
-  "Raspagem com botão de raspar aos poucos, ajuste dos riscos e a sobra de papel que fica no lugar",
-  "Luz nova na biblioteca: Inspeção do CS2, para o item aparecer como na tela do jogo",
-  "Quem tem o CS:GO antigo instalado ao lado do CS2 não perde mais a biblioteca de skins",
-  "Esta janela de novidades aparece depois de cada atualização e fica guardada em Vista > Programa"
+  "Todos os chaveiros do CS2 na aba Chaveiros: um clique e ele se pendura na arma, no lugar que o jogo usa",
+  "Física: o chaveiro balança com a arma, cai na vertical e não atravessa a lateral. Arraste com o mouse para puxar, ou congele a pose para a thumbnail",
+  "A Placa de Adesivo recebe qualquer adesivo do jogo, e o link Inspecionar no jogo traz o chaveiro da arma",
+  "No After, o chaveiro balança com os keyframes do grupo",
+  "Pintura das skins conferida com o shader do próprio CS2, estilo por estilo",
+  "Skins de cor sólida (como Selva e Ultravioleta) agora saem com as cores certas",
+  "Desgaste das armas novas do CS2 com a conta do jogo, mostrando o material de baixo onde a tinta saiu",
+  "Têmpera nova (Tratamento Térmico), retícula e imagens sobrepostas como no jogo",
+  "A busca da biblioteca começa limpa quando você troca entre skins, adesivos e chaveiros"
  ],
  "en": [
-  "Loose stickers come on CS2's own sheet, with the real paper behind and the sticker as a second layer in front",
-  "Three papers to choose from: the one CS2 uses today, the one with the strong logo and the original from CS:GO, if it is installed. You can also use a picture of yours",
-  "Scraping with a button to scrape little by little, control over the scratches and the paper residue left behind",
-  "New light in the library: CS2 inspect, so the item looks like it does on the game screen",
-  "Having the old CS:GO installed next to CS2 no longer breaks the skin library",
-  "This what's new window shows up after every update and stays available in View > Program"
+  "Every CS2 charm in the Charms tab: one click and it hangs on the weapon, in the spot the game uses",
+  "Physics: the charm swings with the weapon, hangs straight down and does not go through the side. Drag it with the mouse to pull it, or freeze the pose for a thumbnail",
+  "The Sticker Slab takes any sticker from the game, and the Inspect in Game link brings the weapon's charm",
+  "In After Effects, the charm swings with the group's keyframes",
+  "Skin painting checked against CS2's own shader, style by style",
+  "Solid color skins (like Jungle and Ultraviolet) now come out with the right colors",
+  "Wear on the new CS2 weapons follows the game's math, showing the material underneath where the paint is gone",
+  "New case hardening (Heat Treated), halftone and overlaid images as in the game",
+  "The library search starts clean when you switch between skins, stickers and charms"
  ],
  "files": [
   {
    "name": "Tempera3D.exe",
-   "file": "Tempera3D.exe-1bc23430c4b1.gz",
-   "sha256": "1bc23430c4b1e0f3905655e9bacf05e29017e7e33219e43b8beb05f45c0c432d",
-   "size": 38550731
+   "file": "Tempera3D.exe-d69a4a616ae2.gz",
+   "sha256": "d69a4a616ae2a11d375302e7cd1d0a4583a4f95c1797fedf2d3708b7cb7ca7d0",
+   "size": 38876664
   },
   {
    "name": "Tempera3D-After.dll",
-   "file": "Tempera3D-After.dll-3df745c082a1.gz",
-   "sha256": "3df745c082a17fdaba2a68e17126b7f7f2d610156e896394ea10b3d4e1d1e7c2",
-   "size": 21070721
+   "file": "Tempera3D-After.dll-a978f3cb1fe9.gz",
+   "sha256": "a978f3cb1fe919385bbbf4fa60aec3fbaed63b8a9fd02f28ba0a229c847eedd3",
+   "size": 21171919
   },
   {
    "name": "Tempera3D.aex",
@@ -37,9 +43,9 @@
   },
   {
    "name": "Tempera3D-CS2.exe",
-   "file": "Tempera3D-CS2.exe-e8feb898d323.gz",
-   "sha256": "e8feb898d3234488bc09c5d2e80d8da21a96d1dfbe70fb81363b4de207c575bd",
-   "size": 45814322
+   "file": "Tempera3D-CS2.exe-2d1dab622c80.gz",
+   "sha256": "2d1dab622c805c78d082d78f86e75a5580a7d8899125c00aea61c4e2ce3a22c8",
+   "size": 45817212
   },
   {
    "name": "LICENCAS.txt",
