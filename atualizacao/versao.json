@@ -1,33 +1,25 @@
 {
- "version": "0.6.1",
+ "version": "0.6.2",
  "pt": [
-  "Um instalador só, sem .bat e sem administrador; o programa se atualiza sozinho",
-  "Instalar no After Effects por dentro do programa, só no After que existe de verdade",
-  "Adesivo solto agora vem no papel do CS2, com papel e adesivo que ligam e desligam",
-  "Texturas leves para PCs mais fracos (janela Vista); a imagem exportada continua completa",
-  "Guardar os seus acabamentos e arrastar da biblioteca para uma parte do modelo",
-  "Adicionar HDRIs, ajustar cada uma e criar ambientes com as suas luzes"
+  "Esta é a primeira atualização automática: daqui em diante é sempre assim",
+  "Desinstalar e instalar de novo em seguida não perde mais arquivos"
  ],
  "en": [
-  "A single installer, no .bat and no administrator; the program updates itself",
-  "Install into After Effects from inside the program, only in the After that is really there",
-  "Loose stickers now come on the CS2 paper; paper and sticker can be shown or hidden",
-  "Light textures for weaker PCs (View window); the exported image is still complete",
-  "Save your own finishes and drag from the library onto a part of the model",
-  "Add HDRIs, adjust each one and build environments with your own lights"
+  "This is the first automatic update: from now on it always works like this",
+  "Uninstalling and installing again right away no longer loses files"
  ],
  "files": [
   {
    "name": "Tempera3D.exe",
-   "file": "Tempera3D.exe-513d087e4302.gz",
-   "sha256": "513d087e4302549bcf97bb2882d1cdcd49872a9105c4a54287034f1a05415f42",
-   "size": 38525162
+   "file": "Tempera3D.exe-29abb48ef008.gz",
+   "sha256": "29abb48ef008e358d4fa8a9e184d61120890d38da2ffb9f73d00cb598474c2b3",
+   "size": 38531526
   },
   {
    "name": "Tempera3D-After.dll",
-   "file": "Tempera3D-After.dll-d22898f9c21a.gz",
-   "sha256": "d22898f9c21af76716aa2e992c1e41bbd14064fda882ca7ca94c068e87ad3e93",
-   "size": 21082451
+   "file": "Tempera3D-After.dll-f7b679e34668.gz",
+   "sha256": "f7b679e34668fda71783650d251d582be550d22125e73f4861965faef30ab920",
+   "size": 21082122
   },
   {
    "name": "Tempera3D.aex",
