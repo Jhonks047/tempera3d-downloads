@@ -1,37 +1,37 @@
 {
- "version": "0.7.2",
+ "version": "0.7.3",
  "pt": [
-  "Todos os 82 chaveiros do CS2 refeitos com os materiais e as fórmulas do próprio jogo: cores, glitter, brilho perolado e reflexos",
-  "Pattern de 0 a 100.000 na janela Chaveiro: arraste, digite, sorteie ou volte ao da loja",
-  "Butaninho com vidro transparente e líquido dentro, que balança com a arma, faz ondas e bolhas. A cor e o nível vêm do pattern",
-  "Bola 8 Mestre: escolha a resposta que aparece na janelinha",
-  "Placa de Adesivo com vidro que mostra o fundo e a moldura na cor da raridade do adesivo",
-  "O link Inspecionar no jogo traz também o pattern do chaveiro",
-  "Relevo das skins do CS2 corrigido: estava girado e mais forte do que no jogo",
-  "Adesivos do CS2 com o brilho certo do papel, que saía fosco demais"
+  "Armas e facas do CS2 com todos os movimentos do jogo: sacar, inspecionar, recarregar, atirar e os golpes de faca. A AK-47 passou de 6 opções para 12, e a Butterfly tem 16",
+  "A arma inteira se move como na sua mão: gira na inspeção e dá o coice no tiro",
+  "Tempo de cada animação igual ao do jogo",
+  "Saíram da lista as poses paradas que não faziam nada",
+  "Nomes em português. O nome original do arquivo aparece ao passar o mouse",
+  "Segurar a arma no lugar: só o ferrolho, o carregador e o gatilho se mexem",
+  "O chaveiro acompanha a arma e balança com a animação, aqui e no After",
+  "Projetos antigos recebem as animações novas sozinhos ao abrir"
  ],
  "en": [
-  "All 82 CS2 charms rebuilt with the game's own materials and formulas: colours, glitter, pearlescence and reflections",
-  "Pattern from 0 to 100,000 in the Charm window: drag, type, randomise or go back to the store one",
-  "Butane Buddy with see-through glass and liquid inside that swings with the weapon, makes waves and bubbles. Colour and level come from the pattern",
-  "8 Ball IGL: choose the answer that shows in its window",
-  "Sticker Slab with glass that shows the background and the frame in the sticker's rarity colour",
-  "The Inspect in Game link also brings the charm pattern",
-  "Fixed the surface relief of CS2 skins: it was rotated and stronger than in the game",
-  "CS2 stickers with the right paper gloss, which came out too matte"
+  "CS2 guns and knives with every move from the game: draw, inspect, reload, shoot and the knife attacks. The AK-47 went from 6 options to 12, and the Butterfly has 16",
+  "The whole gun moves as it does in your hand: it turns when you inspect it and kicks when you shoot",
+  "Every animation takes the same time as in the game",
+  "The still poses that did nothing left the list",
+  "Readable names. The original file name shows when you hover",
+  "Hold the gun in place: only the bolt, the magazine and the trigger move",
+  "The charm follows the gun and swings with the animation, here and in After Effects",
+  "Old projects get the new animations by themselves when you open them"
  ],
  "files": [
   {
    "name": "Tempera3D.exe",
-   "file": "Tempera3D.exe-956ed9b62f8e.gz",
-   "sha256": "956ed9b62f8ececd49079f05827cfc42ef2531b3e250528e313c94db1c417eaf",
-   "size": 39586302
+   "file": "Tempera3D.exe-9202cbd75662.gz",
+   "sha256": "9202cbd756620a611c1342d8977fb90dbf41f6e5bc4e66fdd1ffae582c003339",
+   "size": 39616456
   },
   {
    "name": "Tempera3D-After.dll",
-   "file": "Tempera3D-After.dll-9eb74b09c85b.gz",
-   "sha256": "9eb74b09c85b8be970add8a446f7f78d8f1bf9841b0660ea31d89b8dc3e41718",
-   "size": 21456787
+   "file": "Tempera3D-After.dll-d8ec676833bc.gz",
+   "sha256": "d8ec676833bc0143aeff657da0d2920980c64348e1fc0a5b8ca8695338b88b35",
+   "size": 21460464
   },
   {
    "name": "Tempera3D.aex",
@@ -41,9 +41,9 @@
   },
   {
    "name": "Tempera3D-CS2.exe",
-   "file": "Tempera3D-CS2.exe-9ac0e1fd38ef.gz",
-   "sha256": "9ac0e1fd38ef12c36b54b51bfb373e992c8a1d0f3a1a83b3bb3454e30db05ca4",
-   "size": 45817670
+   "file": "Tempera3D-CS2.exe-777d8ac2097b.gz",
+   "sha256": "777d8ac2097b9194832c971aff2d171362f44f7dea8a4d324aa5f9a5d5e27dc5",
+   "size": 45824836
   },
   {
    "name": "LICENCAS.txt",
