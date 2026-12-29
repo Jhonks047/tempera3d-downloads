@@ -1,39 +1,33 @@
 {
- "version": "0.7.0",
+ "version": "0.7.1",
  "pt": [
-  "Todos os chaveiros do CS2 na aba Chaveiros: um clique e ele se pendura na arma, no lugar que o jogo usa",
-  "Física: o chaveiro balança com a arma, cai na vertical e não atravessa a lateral. Arraste com o mouse para puxar, ou congele a pose para a thumbnail",
-  "A Placa de Adesivo recebe qualquer adesivo do jogo, e o link Inspecionar no jogo traz o chaveiro da arma",
-  "No After, o chaveiro balança com os keyframes do grupo",
-  "Pintura das skins conferida com o shader do próprio CS2, estilo por estilo",
-  "Skins de cor sólida (como Selva e Ultravioleta) agora saem com as cores certas",
-  "Desgaste das armas novas do CS2 com a conta do jogo, mostrando o material de baixo onde a tinta saiu",
-  "Têmpera nova (Tratamento Térmico), retícula e imagens sobrepostas como no jogo",
-  "A busca da biblioteca começa limpa quando você troca entre skins, adesivos e chaveiros"
+  "Grade no chão ligada de fábrica, com a cruz do centro da cena. O botão para esconder fica na barra da esquerda",
+  "Mover a vista mexe só a câmera: objeto, chão, grade e círculo da luz andam juntos",
+  "O chão fica no lugar quando você levanta um objeto, e a sombra no chão também",
+  "Ao mover um objeto pelas setas, um fio até o chão mostra a altura dele",
+  "Objetos novos já entram apoiados no chão, e Apoiar no chão usa o chão da cena",
+  "De frente e de lado, o chão aparece como uma linha"
  ],
  "en": [
-  "Every CS2 charm in the Charms tab: one click and it hangs on the weapon, in the spot the game uses",
-  "Physics: the charm swings with the weapon, hangs straight down and does not go through the side. Drag it with the mouse to pull it, or freeze the pose for a thumbnail",
-  "The Sticker Slab takes any sticker from the game, and the Inspect in Game link brings the weapon's charm",
-  "In After Effects, the charm swings with the group's keyframes",
-  "Skin painting checked against CS2's own shader, style by style",
-  "Solid color skins (like Jungle and Ultraviolet) now come out with the right colors",
-  "Wear on the new CS2 weapons follows the game's math, showing the material underneath where the paint is gone",
-  "New case hardening (Heat Treated), halftone and overlaid images as in the game",
-  "The library search starts clean when you switch between skins, stickers and charms"
+  "Floor grid on by default, with a cross at the center of the scene. The button to hide it is in the left bar",
+  "Panning only moves the camera: object, floor, grid and light ring move together",
+  "The floor stays put when you lift an object, and so does the shadow on the floor",
+  "When you move an object by its arrows, a line down to the floor shows how high it is",
+  "New objects come in resting on the floor, and Drop to floor uses the scene floor",
+  "From the front and the sides, the floor shows as a line"
  ],
  "files": [
   {
    "name": "Tempera3D.exe",
-   "file": "Tempera3D.exe-d69a4a616ae2.gz",
-   "sha256": "d69a4a616ae2a11d375302e7cd1d0a4583a4f95c1797fedf2d3708b7cb7ca7d0",
-   "size": 38876664
+   "file": "Tempera3D.exe-dc59fbdc010e.gz",
+   "sha256": "dc59fbdc010e532df8d7c740c63e7afbd2b42cb985b3e1a251bbdc87c15dd5d3",
+   "size": 38971568
   },
   {
    "name": "Tempera3D-After.dll",
-   "file": "Tempera3D-After.dll-a978f3cb1fe9.gz",
-   "sha256": "a978f3cb1fe919385bbbf4fa60aec3fbaed63b8a9fd02f28ba0a229c847eedd3",
-   "size": 21171919
+   "file": "Tempera3D-After.dll-60c942369f9d.gz",
+   "sha256": "60c942369f9d86d168615f72cb67ca714e10bf8398c206de33ca40f006cd2580",
+   "size": 21170330
   },
   {
    "name": "Tempera3D.aex",
@@ -43,9 +37,9 @@
   },
   {
    "name": "Tempera3D-CS2.exe",
-   "file": "Tempera3D-CS2.exe-2d1dab622c80.gz",
-   "sha256": "2d1dab622c805c78d082d78f86e75a5580a7d8899125c00aea61c4e2ce3a22c8",
-   "size": 45817212
+   "file": "Tempera3D-CS2.exe-bf07cb6590b8.gz",
+   "sha256": "bf07cb6590b88741fc73a1805f669d8c676e91569918eac50d9a4b55387a5adc",
+   "size": 45817214
   },
   {
    "name": "LICENCAS.txt",
