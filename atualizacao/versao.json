@@ -1,18 +1,67 @@
 {
- "version": "0.9.0",
+ "version": "0.10.0",
  "pt": [
-  "Na primeira vez que o programa abre, um tutorial mostra como pôr uma skin na cena, acender as luzes e exportar a imagem, apontando para a tela de verdade",
-  "A parte do After Effects vai de instalar o efeito até animar com keyframes. Dá para ver só ela",
-  "Para abrir quando quiser: clique no nome do projeto, no alto à esquerda, e em Tutorial",
-  "Conserto: as setas do objeto voltaram a mover, girar e mudar o tamanho. Desde a 0.8.0, puxar uma delas girava a câmera"
+  "As 94 luvas do CS2 estão na biblioteca, em Skins › Luvas, com desgaste e seed, na pose do inventário e com a animação do jogo",
+  "Contador StatTrak nas armas, com o número que você quiser. Nas facas ele vai gravado na lâmina",
+  "Etiqueta de nome na arma, com até 20 letras",
+  "O link “Inspecionar no jogo” traz luvas, o número do StatTrak e a etiqueta",
+  "Material: ajuste novo Tecido, para pano, veludo e camurça",
+  "Juntar arquivos, no menu do projeto: copia tudo o que você usou para uma pasta só, para levar a outro computador. A pasta pode mudar de lugar",
+  "No After, um projeto que pede skins que não estão no computador refaz elas sozinho. Se faltar algum arquivo, a camada diz qual",
+  "Vista › Programa mostra quanto as skins guardadas ocupam, com um botão para limpar",
+  "Se a placa de vídeo não servir, ou se o programa quebrar, ele diz o motivo em vez de fechar calado",
+  "O programa avisa quando o After instalado é antigo demais para o efeito",
+  "Os nomes no painel do After passam a ter acento: depois de usar o efeito uma vez, vale na próxima vez que o After abrir"
  ],
  "en": [
-  "The first time the program opens, a tutorial shows how to put a skin in the scene, turn on the lights and export the picture, pointing at the real screen",
-  "The After Effects part goes from installing the effect to animating with keyframes. You can see just that part",
-  "To open it any time: click the project name, at the top left, then Tutorial",
-  "Fix: the object's arrows move, rotate and resize again. Since 0.8.0, pulling one of them turned the camera"
+  "All 94 CS2 gloves are in the library, under Skins › Gloves, with wear and seed, in the inventory pose and with the game's animation",
+  "StatTrak counter on weapons, with any number you want. On knives it is engraved on the blade",
+  "Name tag on the weapon, up to 20 letters",
+  "The “Inspect in game” link brings gloves, the StatTrak number and the name tag",
+  "Material: new Fabric setting, for cloth, velvet and suede",
+  "Collect files, in the project menu: copies everything you used to a single folder, to take to another computer. The folder can be moved",
+  "In After Effects, a project that asks for skins that are not on the computer rebuilds them on its own. If a file is missing, the layer says which one",
+  "View › Program shows how much space the stored skins take, with a button to clear them",
+  "If the graphics card does not work, or if the program crashes, it says why instead of closing silently",
+  "The program warns you when the installed After Effects is too old for the effect",
+  "Names in the After Effects panel now have accents in Portuguese: after using the effect once, it applies the next time After Effects opens"
  ],
  "notes": [
+  {
+   "version": "0.10.0",
+   "pt": {
+    "title": "Luvas, StatTrak e etiqueta de nome",
+    "items": [
+     "As 94 luvas do CS2 estão na biblioteca, em Skins › Luvas, com desgaste e seed, na pose do inventário e com a animação do jogo",
+     "Contador StatTrak nas armas, com o número que você quiser. Nas facas ele vai gravado na lâmina",
+     "Etiqueta de nome na arma, com até 20 letras",
+     "O link “Inspecionar no jogo” traz luvas, o número do StatTrak e a etiqueta",
+     "Material: ajuste novo Tecido, para pano, veludo e camurça",
+     "Juntar arquivos, no menu do projeto: copia tudo o que você usou para uma pasta só, para levar a outro computador. A pasta pode mudar de lugar",
+     "No After, um projeto que pede skins que não estão no computador refaz elas sozinho. Se faltar algum arquivo, a camada diz qual",
+     "Vista › Programa mostra quanto as skins guardadas ocupam, com um botão para limpar",
+     "Se a placa de vídeo não servir, ou se o programa quebrar, ele diz o motivo em vez de fechar calado",
+     "O programa avisa quando o After instalado é antigo demais para o efeito",
+     "Os nomes no painel do After passam a ter acento: depois de usar o efeito uma vez, vale na próxima vez que o After abrir"
+    ]
+   },
+   "en": {
+    "title": "Gloves, StatTrak and name tags",
+    "items": [
+     "All 94 CS2 gloves are in the library, under Skins › Gloves, with wear and seed, in the inventory pose and with the game's animation",
+     "StatTrak counter on weapons, with any number you want. On knives it is engraved on the blade",
+     "Name tag on the weapon, up to 20 letters",
+     "The “Inspect in game” link brings gloves, the StatTrak number and the name tag",
+     "Material: new Fabric setting, for cloth, velvet and suede",
+     "Collect files, in the project menu: copies everything you used to a single folder, to take to another computer. The folder can be moved",
+     "In After Effects, a project that asks for skins that are not on the computer rebuilds them on its own. If a file is missing, the layer says which one",
+     "View › Program shows how much space the stored skins take, with a button to clear them",
+     "If the graphics card does not work, or if the program crashes, it says why instead of closing silently",
+     "The program warns you when the installed After Effects is too old for the effect",
+     "Names in the After Effects panel now have accents in Portuguese: after using the effect once, it applies the next time After Effects opens"
+    ]
+   }
+  },
   {
    "version": "0.9.0",
    "pt": {
@@ -269,15 +318,15 @@
  "files": [
   {
    "name": "Tempera3D.exe",
-   "file": "Tempera3D.exe-79652ff7e4c1.gz",
-   "sha256": "79652ff7e4c1351ed12dff3258eb74948173aced40cc79088adcd6ecc209bdab",
-   "size": 40315553
+   "file": "Tempera3D.exe-e9c83df64148.gz",
+   "sha256": "e9c83df6414823d30425d86729378d6d8337d5fe23e5f2779194bb7644ac973f",
+   "size": 40935053
   },
   {
    "name": "Tempera3D-After.dll",
-   "file": "Tempera3D-After.dll-798d4be0145e.gz",
-   "sha256": "798d4be0145e5c5c5c742357c4c5d3b474106480f08477fa527a41e9e2d8ec7b",
-   "size": 21541758
+   "file": "Tempera3D-After.dll-ab1a0a6be16b.gz",
+   "sha256": "ab1a0a6be16ba3c88d184d8ab372eb8dc138575de5929238c5c303ec55a9c07e",
+   "size": 21763446
   },
   {
    "name": "Tempera3D.aex",
@@ -287,9 +336,9 @@
   },
   {
    "name": "Tempera3D-CS2.exe",
-   "file": "Tempera3D-CS2.exe-683ee750efbb.gz",
-   "sha256": "683ee750efbb9ba7fac77975de6b68f37035b626259edcb34305487abf839d25",
-   "size": 45836086
+   "file": "Tempera3D-CS2.exe-628cd81aec41.gz",
+   "sha256": "628cd81aec417182b877077cf7fb65c977cd43e79ede1ce1dc1e3a75c5e2c6bc",
+   "size": 45844707
   },
   {
    "name": "LICENCAS.txt",
